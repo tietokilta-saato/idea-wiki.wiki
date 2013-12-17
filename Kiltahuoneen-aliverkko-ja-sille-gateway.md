@@ -1,6 +1,7 @@
 # Vaatimukset
 * Yksi tietokone
 * Käyttiksenä OpenWRT
+    - Toinen vaihtoehto esim normi debian ja iptables, jonka jälkeen koneella voi sit ajaa helposti muitakin palveluita.
 * Palomuurisäännöt kekkoselle gateway-koneelle
 * Tarpeeksi iso kytkin
 
