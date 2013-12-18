@@ -15,3 +15,5 @@
 # Haitat
 1. Aktiivinen valvonta ja fiksailu
     * Lisää työtaakkaa meille (???)
+2. Single point of failure
+    * Jos gateway hajoaa, kaikki koneet alhaalla. Jos säätäjät ovat lomalla, voi kestää pitkäänkin.
