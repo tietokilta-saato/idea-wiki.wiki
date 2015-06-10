@@ -9,4 +9,4 @@ Staattinen: Jetch
 Dynaaminen: Shadikka
 Leiska: Bansku
 
-Projektiin saa liittyä mukaan ja kysele ihmeessä.
+Projektiin saa liittyä mukaan ja kysele ihmeessä. #saatajat @ IRCnet
